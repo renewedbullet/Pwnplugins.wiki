@@ -1,5 +1,7 @@
 To install this plugin after updating your plugins list use the following command:
-sudo pwnagotchi plugins install memtemp-plus
+
+
+     sudo pwnagotchi plugins install memtemp-plus
 
 ______________________________________________________________________________________
 
