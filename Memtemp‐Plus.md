@@ -5,15 +5,11 @@ To install this plugin after updating your plugins list use the following comman
 
 ______________________________________________________________________________________
 
-Add the following lines to your /etc/pwnagotchi/config.toml
+Please refer to how to edit config.toml
+
+Add the following to your config.toml
 
 
-To edit this file use the following commands:
-
-
-     sudo nano /etc/pwnagotchi/config.toml  
-  
-Add the lines below into the config file to save this press CTRL+X , Y , then Enter.
 __________________________________________
 
     main.plugins.memtemp-plus.enabled = true
